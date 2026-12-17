@@ -1,0 +1,24 @@
+
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:#f7f7f5;color:#191919;font-family:Arial,Helvetica,sans-serif}
+body{font-size:14px}.page{max-width:1120px;margin:0 auto;padding:34px 28px 80px}
+header{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid #d5d5d0;padding-bottom:14px;margin-bottom:20px}
+h1{font-size:17px;font-weight:600;letter-spacing:.01em;margin:0}.catalogue{color:#777;font-size:13px}
+.line{border-bottom:1px solid #d8d8d3;padding:17px 0}
+.line-head{display:flex;align-items:center;gap:18px;cursor:pointer;list-style:none}
+.line-head::-webkit-details-marker{display:none}.line-no{color:#888;width:28px;flex:none;font-variant-numeric:tabular-nums}
+.syllables{display:flex;flex-wrap:wrap;gap:0 12px;line-height:1.9;font-family:Georgia,"Times New Roman",serif;font-size:19px}
+.syllable{white-space:pre}.chevron{margin-left:auto;color:#777;font-size:13px}
+details[open] .chevron{transform:rotate(180deg)}
+.panel{padding:14px 0 4px 46px}
+.selectors{display:flex;align-items:center;flex-wrap:wrap;gap:8px 17px;margin:0 0 13px;padding:0 0 11px;border-bottom:1px solid #e1e1dc}
+.selector{display:flex;align-items:center;gap:5px;color:#444;font-size:12px;white-space:nowrap}.selector input{accent-color:#222;margin:0}
+.witness-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 9px}
+.witness-tools button,.zoom-tools button{border:1px solid #d1d1cb;background:transparent;color:#333;border-radius:3px;padding:4px 7px;font-size:11px;cursor:pointer}
+.witness-tools button:disabled{opacity:.3;cursor:default}
+.zoom-tools{display:flex;gap:5px;margin-left:auto;align-items:center}.zoom-label{font-size:11px;color:#777;min-width:42px;text-align:center}
+.witness{margin:0 0 10px;border:1px solid #deded8;background:#fff}
+.witness-label{font-size:11px;color:#555;padding:6px 9px;border-bottom:1px solid #ecece8;display:flex;justify-content:space-between}
+.image-viewport{height:132px;overflow:hidden;position:relative;cursor:grab;background:#fff;touch-action:none}
+.image-viewport:active{cursor:grabbing}.image-viewport img{position:absolute;max-width:none;max-height:none;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.empty{font-size:12px;color:#888;padding:22px 0}
+@media(max-width:650px){.page{padding:22px 15px}.panel{padding-left:0}.syllables{font-size:17px}.image-viewport{height:110px}.selectors{gap:9px 12px}}

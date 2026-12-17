@@ -1,0 +1,156 @@
+{
+  "title": "Cuneiform incantation",
+  "catalogue": "AO 6489",
+  "lines": [
+    {
+      "number": 1,
+      "text": "[n]a-šá-⌈a⌉-a-ta5 qé-ṭa-ri mi-in ig-ga-ri",
+      "witnesses": [
+        {
+          "id": "l01-photo-a",
+          "label": "Photograph A",
+          "kind": "Photograph",
+          "src": "/images/line-01-photo-a.png"
+        },
+        {
+          "id": "l01-handcopy-a",
+          "label": "Hand copy A",
+          "kind": "Hand copy",
+          "src": "/images/line-01-handcopy-a.png"
+        },
+        {
+          "id": "l01-photo-b",
+          "label": "Photograph B",
+          "kind": "Photograph",
+          "src": "/images/line-01-photo-b.JPG"
+        },
+        {
+          "id": "l01-handcopy-b",
+          "label": "Hand copy B",
+          "kind": "Hand copy",
+          "src": "/images/line-01-handcopy-b.png"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "text": "⌈’aḫ-ḫa?-de?-e?⌉-ti-ik mi-in si-ip-pa-a di-a-ba-ba-a’",
+      "witnesses": [
+        {
+          "id": "l02-photo-a",
+          "label": "Photograph A",
+          "kind": "Photograph",
+          "src": "/images/line-02-photo-a.JPG"
+        },
+        {
+          "id": "l02-handcopy-a",
+          "label": "Hand copy A",
+          "kind": "Hand copy",
+          "src": "/images/line-02-handcopy-a.png"
+        },
+        {
+          "id": "l02-photo-b",
+          "label": "Photograph B",
+          "kind": "Photograph",
+          "src": "/images/line-02-photo-b.JPG"
+        },
+        {
+          "id": "l02-handcopy-b",
+          "label": "Hand copy B",
+          "kind": "Hand copy",
+          "src": "/images/line-02-handcopy-b.png"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "text": "⌈maḫ⌉-ḫe-te-e ti-ḫu-ú-ut li-iš-šá-ni-i’",
+      "witnesses": [
+        {
+          "id": "l03-photo-a",
+          "label": "Photograph A",
+          "kind": "Photograph",
+          "src": "/images/line-03-photo-a.JPG"
+        },
+        {
+          "id": "l03-handcopy-a",
+          "label": "Hand copy A",
+          "kind": "Hand copy",
+          "src": "/images/line-03-handcopy-a.png"
+        },
+        {
+          "id": "l03-photo-b",
+          "label": "Photograph B",
+          "kind": "Photograph",
+          "src": "/images/line-03-photo-b.JPG"
+        },
+        {
+          "id": "l03-handcopy-b",
+          "label": "Hand copy B",
+          "kind": "Hand copy",
+          "src": "/images/line-03-handcopy-b.png"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "text": "ḫa-[a]l-le-ta₅ al ba-a-a ma-le-e mi-il-in-ni",
+      "witnesses": [
+        {
+          "id": "l04-photo-a",
+          "label": "Photograph A",
+          "kind": "Photograph",
+          "src": "/images/line-04-photo-a.JPG"
+        },
+        {
+          "id": "l04-handcopy-a",
+          "label": "Hand copy A",
+          "kind": "Hand copy",
+          "src": "/images/line-04-handcopy-a.png"
+        },
+        {
+          "id": "l04-photo-b",
+          "label": "Photograph B",
+          "kind": "Photograph",
+          "src": "/images/line-04-photo-b.JPG"
+        },
+        {
+          "id": "l04-handcopy-b",
+          "label": "Hand copy B",
+          "kind": "Hand copy",
+          "src": "/images/line-04-handcopy-b.png"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "text": "pa-tu-ú-ri a-si-ir li-iš-šá-an: ag-gan-nu",
+      "witnesses": [
+        {
+          "id": "l05-photo-a",
+          "label": "Photograph A",
+          "kind": "Photograph",
+          "src": "/images/line-05-photo-a.JPG"
+        },
+        {
+          "id": "l05-handcopy-a",
+          "label": "Hand copy A",
+          "kind": "Hand copy",
+          "src": "/images/line-05-handcopy-a.png"
+        },
+        {
+          "id": "l05-photo-b",
+          "label": "Photograph B",
+          "kind": "Photograph",
+          "src": "/images/line-05-photo-b.JPG"
+        },
+        {
+          "id": "l05-handcopy-b",
+          "label": "Hand copy B",
+          "kind": "Hand copy",
+          "src": "/images/line-05-handcopy-b.png"
+        }
+      ]
+    }
+  ]
+}
